@@ -112,3 +112,7 @@ PROMPT='%F{blue}%~%f${git_prompt} %# '
 
 # --- Optional: z for directory jumping ---
 # Uncomment if you install zoxide: eval "$(zoxide init zsh)"
+
+
+# Added by Antigravity CLI installer
+export PATH="/home/jth/.local/bin:$PATH"
